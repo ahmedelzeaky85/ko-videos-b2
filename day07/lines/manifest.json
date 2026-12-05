@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 7,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ko-b2-day07-s01",
+   "ko": "환경 문제는 더 이상 미룰 수 없습니다.",
+   "ar": "مشكلة البيئة مينفعش تتأجل أكتر",
+   "bytes": 31488
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ko-b2-day07-s02",
+   "ko": "기후 변화가 이미 나타나고 있습니다.",
+   "ar": "تغير المناخ بيظهر خلاص",
+   "bytes": 22464
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ko-b2-day07-s03",
+   "ko": "여름이 점점 더 길어지고 있습니다.",
+   "ar": "الصيف بيطول أكتر وأكتر",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ko-b2-day07-s04",
+   "ko": "이상 기후가 자주 발생합니다.",
+   "ar": "الطقس الغريب بيحصل كتير",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ko-b2-day07-s05",
+   "ko": "우리는 에너지를 아껴야 합니다.",
+   "ar": "لازم نوفر الطاقة",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ko-b2-day07-s06",
+   "ko": "재생 에너지로 바꾸는 것이 필요합니다.",
+   "ar": "لازم نتحول للطاقة المتجددة",
+   "bytes": 68544
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ko-b2-day07-s07",
+   "ko": "기업도 책임을 져야 합니다.",
+   "ar": "الشركات كمان لازم تتحمل مسؤولية",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ko-b2-day07-s08",
+   "ko": "개인의 실천도 중요합니다.",
+   "ar": "مجهود الفرد مهم كمان",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ko-b2-day07-s09",
+   "ko": "일회용품을 줄이는 것부터 시작합시다.",
+   "ar": "نبدأ بتقليل الحاجات اللي بتترمي",
+   "bytes": 26688
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ko-b2-day07-s10",
+   "ko": "대중교통을 이용하는 것이 좋습니다.",
+   "ar": "الأحسن نستخدم المواصلات العامة",
+   "bytes": 25152
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "ko-b2-day07-s11",
+   "ko": "음식을 남기지 않도록 합시다.",
+   "ar": "خلينا مانرميش أكل",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "ko-b2-day07-s12",
+   "ko": "작은 실천이 모이면 큽니다.",
+   "ar": "المجهود الصغير لما يتجمع بيكبر",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "ko-b2-day07-s13",
+   "ko": "교육을 통해 인식을 높여야 합니다.",
+   "ar": "لازم نزود الوعي بالتعليم",
+   "bytes": 29568
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "ko-b2-day07-s14",
+   "ko": "미래 세대를 위해 노력해야 합니다.",
+   "ar": "لازم نتعب عشان الأجيال الجاية",
+   "bytes": 33792
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "ko-b2-day07-s15",
+   "ko": "저도 할 수 있는 것부터 합니다.",
+   "ar": "أنا كمان بعمل اللي أقدر عليه",
+   "bytes": 20352
+  }
+ ]
+}
