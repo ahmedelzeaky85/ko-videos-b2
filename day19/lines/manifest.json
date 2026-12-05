@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ko-b2-day19-s01",
+   "ko": "언어를 배우는 것은 어렵지만 재미있습니다.",
+   "ar": "تعلم اللغة صعب بس ممتع",
+   "bytes": 32448
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ko-b2-day19-s02",
+   "ko": "실수를 두려워하지 마세요.",
+   "ar": "متخافش من الغلط",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ko-b2-day19-s03",
+   "ko": "많이 들을수록 좋습니다.",
+   "ar": "كل ما تسمع أكتر يبقى أحسن",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ko-b2-day19-s04",
+   "ko": "매일 조금씩 연습하는 것이 효과적입니다.",
+   "ar": "التمرين كل يوم شوية بيفيد",
+   "bytes": 27264
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ko-b2-day19-s05",
+   "ko": "말하기 연습이 중요합니다.",
+   "ar": "تمرين الكلام مهم",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ko-b2-day19-s06",
+   "ko": "원어민과 대화하면 빨리 늡니다.",
+   "ar": "لو اتكلمت مع ناس أهل اللغة بتتحسن بسرعة",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ko-b2-day19-s07",
+   "ko": "문법은 나중에 정리해도 됩니다.",
+   "ar": "القواعد ممكن ترتبها بعدين",
+   "bytes": 26112
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ko-b2-day19-s08",
+   "ko": "단어를 문장으로 외우세요.",
+   "ar": "احفظ الكلمات في جمل",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ko-b2-day19-s09",
+   "ko": "번역기만 믿으면 안 됩니다.",
+   "ar": "مينفعش تعتمد على الترجمة بس",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ko-b2-day19-s10",
+   "ko": "문화도 함께 배워야 합니다.",
+   "ar": "لازم تتعلم الثقافة كمان",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "ko-b2-day19-s11",
+   "ko": "존댓말과 반말을 구분해야 합니다.",
+   "ar": "لازم تفرق بين أسلوب التقدير والعادي",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "ko-b2-day19-s12",
+   "ko": "상황에 맞는 표현을 쓰세요.",
+   "ar": "استخدم التعبير المناسب للموقف",
+   "bytes": 32448
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "ko-b2-day19-s13",
+   "ko": "듣기와 말하기를 함께 연습하세요.",
+   "ar": "اتمرن على السماع والكلام مع بعض",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "ko-b2-day19-s14",
+   "ko": "꾸준함이 가장 중요합니다.",
+   "ar": "الاستمرار أهم حاجة",
+   "bytes": 18048
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "ko-b2-day19-s15",
+   "ko": "저는 매일 삼십 분씩 공부합니다.",
+   "ar": "أنا بذاكر تلاتين دقيقة كل يوم",
+   "bytes": 111168
+  }
+ ]
+}
