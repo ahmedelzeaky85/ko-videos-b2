@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ko-b2-day21-s01",
+   "ko": "요즘 일과 생활의 균형이 중요해졌습니다.",
+   "ar": "اليومين دول التوازن بين الشغل والحياة بقى مهم",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ko-b2-day21-s02",
+   "ko": "저는 저녁에는 일을 하지 않습니다.",
+   "ar": "أنا مش بشتغل بالليل",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ko-b2-day21-s03",
+   "ko": "주말은 가족과 보냅니다.",
+   "ar": "الويك إند بقضيه مع العيلة",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ko-b2-day21-s04",
+   "ko": "야근이 계속되면 건강이 나빠집니다.",
+   "ar": "لو الأوفر تايم كمل صحتي تسوء",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ko-b2-day21-s05",
+   "ko": "회사도 이 문제를 고민해야 합니다.",
+   "ar": "الشركة كمان لازم تفكر في الموضوع ده",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ko-b2-day21-s06",
+   "ko": "업무 시간을 줄이는 제도가 필요합니다.",
+   "ar": "محتاجين نظام يقلل ساعات الشغل",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ko-b2-day21-s07",
+   "ko": "재택근무가 도움이 되는 경우도 있습니다.",
+   "ar": "الشغل من البيت بيساعد في حالات",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ko-b2-day21-s08",
+   "ko": "하지만 경계가 흐려지기도 합니다.",
+   "ar": "بس الحدود بتتلخبط",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ko-b2-day21-s09",
+   "ko": "쉬는 시간을 의식적으로 만들어야 합니다.",
+   "ar": "لازم نعمل وقت راحة بوعي",
+   "bytes": 23232
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ko-b2-day21-s10",
+   "ko": "취미를 가지는 것이 좋습니다.",
+   "ar": "الأحسن يكون عندك هواية",
+   "bytes": 20544
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "ko-b2-day21-s11",
+   "ko": "가족과 대화하는 시간을 확보하세요.",
+   "ar": "خصص وقت للكلام مع العيلة",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "ko-b2-day21-s12",
+   "ko": "스마트폰을 잠시 내려놓으세요.",
+   "ar": "سيب الموبايل شوية",
+   "bytes": 19008
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "ko-b2-day21-s13",
+   "ko": "완벽한 균형은 어렵습니다.",
+   "ar": "التوازن الكامل صعب",
+   "bytes": 17088
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "ko-b2-day21-s14",
+   "ko": "중요한 것은 우선순위입니다.",
+   "ar": "المهم الأولويات",
+   "bytes": 17664
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "ko-b2-day21-s15",
+   "ko": "저는 일보다 사람을 먼저 생각합니다.",
+   "ar": "أنا بفكر في الناس قبل الشغل",
+   "bytes": 25344
+  }
+ ]
+}
