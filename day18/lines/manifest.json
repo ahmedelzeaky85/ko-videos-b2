@@ -1,0 +1,168 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ko-b2-day18-s01",
+   "ko": "재택근무에 대해 어떻게 생각하십니까?",
+   "ar": "إيه رأيك في الشغل من البيت؟",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ko-b2-day18-s02",
+   "ko": "생산성은 오히려 높아졌습니다.",
+   "ar": "الإنتاجية زادت بالعكس",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ko-b2-day18-s03",
+   "ko": "하지만 소통이 어렵지 않습니까?",
+   "ar": "بس التواصل مش صعب؟",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ko-b2-day18-s04",
+   "ko": "도구를 잘 쓰면 문제없습니다.",
+   "ar": "لو استخدمنا الأدوات كويس مفيش مشكلة",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ko-b2-day18-s05",
+   "ko": "저는 대면 회의가 더 효과적이라고 봅니다.",
+   "ar": "أنا شايف الاجتماعات المباشرة أنفع",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ko-b2-day18-s06",
+   "ko": "중요한 논의는 대면이 좋습니다.",
+   "ar": "المناقشات المهمة المباشرة أحسن",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ko-b2-day18-s07",
+   "ko": "집중하기 어려운 사람도 많습니다.",
+   "ar": "في ناس كتير صعب عليهم يركزوا",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ko-b2-day18-s08",
+   "ko": "그래서 사무실 공간도 필요합니다.",
+   "ar": "عشان كده محتاجين مكان في المكتب كمان",
+   "bytes": 22848
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ko-b2-day18-s09",
+   "ko": "혼합 방식이 현실적입니다.",
+   "ar": "النظام المختلط واقعي",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ko-b2-day18-s10",
+   "ko": "일주일에 이틀 출근은 어떻습니까?",
+   "ar": "إيه رأيك نروح يومين في الأسبوع؟",
+   "bytes": 23232
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "ko-b2-day18-s11",
+   "ko": "좋습니다. 팀별로 정하면 됩니다.",
+   "ar": "حلو. كل فريق يحدد",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "ko-b2-day18-s12",
+   "ko": "평가 기준도 바뀌어야 합니다.",
+   "ar": "معايير التقييم لازم تتغير كمان",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "ko-b2-day18-s13",
+   "ko": "결과 중심으로 평가하면 됩니다.",
+   "ar": "التقييم يبقى على النتائج",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "ko-b2-day18-s14",
+   "ko": "동의합니다. 시간보다 결과가 중요합니다.",
+   "ar": "موافق. النتائج أهم من الساعات",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "ko-b2-day18-s15",
+   "ko": "직원 의견도 들어야 합니다.",
+   "ar": "لازم نسمع رأي الموظفين",
+   "bytes": 19968
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "ko-b2-day18-s16",
+   "ko": "설문을 해 보는 것이 좋겠습니다.",
+   "ar": "الأحسن نعمل استبيان",
+   "bytes": 18432
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "ko-b2-day18-s17",
+   "ko": "제가 준비하겠습니다.",
+   "ar": "أنا هجهزه",
+   "bytes": 14592
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "ko-b2-day18-s18",
+   "ko": "결과가 나오면 함께 논의합시다.",
+   "ar": "لما تطلع النتايج نناقشها مع بعض",
+   "bytes": 22464
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "ko-b2-day18-s19",
+   "ko": "좋습니다. 좋은 논의였습니다.",
+   "ar": "حلو. كان نقاش مفيد",
+   "bytes": 21312
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "ko-b2-day18-s20",
+   "ko": "감사합니다. 정리해서 공유하겠습니다.",
+   "ar": "شكراً. هرتب وأشارك",
+   "bytes": 23808
+  }
+ ]
+}
