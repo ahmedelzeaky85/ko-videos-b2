@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ko-b2-day13-s01",
+   "ko": "요즘 물가가 많이 올랐습니다.",
+   "ar": "الأسعار غليت كتير اليومين دول",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ko-b2-day13-s02",
+   "ko": "생활비 부담이 커졌습니다.",
+   "ar": "تكلفة المعيشة زادت",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ko-b2-day13-s03",
+   "ko": "월급은 그대로입니다.",
+   "ar": "المرتب زي ما هو",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ko-b2-day13-s04",
+   "ko": "그래서 저축하기가 어렵습니다.",
+   "ar": "عشان كده صعب أوفر",
+   "bytes": 63168
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ko-b2-day13-s05",
+   "ko": "가계부를 쓰기 시작했습니다.",
+   "ar": "بدأت أكتب مصاريفي",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ko-b2-day13-s06",
+   "ko": "불필요한 지출을 줄이고 있습니다.",
+   "ar": "بقلل المصاريف اللي مش لازم",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ko-b2-day13-s07",
+   "ko": "구독 서비스를 정리했습니다.",
+   "ar": "رتّبت الاشتراكات",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ko-b2-day13-s08",
+   "ko": "작은 돈도 모으면 큽니다.",
+   "ar": "حتى الفلوس الصغيرة لما تتجمع بتكبر",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ko-b2-day13-s09",
+   "ko": "비상금을 준비해야 합니다.",
+   "ar": "لازم يكون عندي احتياطي",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ko-b2-day13-s10",
+   "ko": "투자는 신중하게 해야 합니다.",
+   "ar": "الاستثمار لازم يكون بحرص",
+   "bytes": 21888
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "ko-b2-day13-s11",
+   "ko": "빚을 줄이는 것이 우선입니다.",
+   "ar": "الأولوية تقليل الديون",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "ko-b2-day13-s12",
+   "ko": "경제 상황이 좋지 않습니다.",
+   "ar": "الوضع الاقتصادي مش حلو",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "ko-b2-day13-s13",
+   "ko": "실업률도 높아졌습니다.",
+   "ar": "البطالة زادت كمان",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "ko-b2-day13-s14",
+   "ko": "그래도 희망을 잃지 않아야 합니다.",
+   "ar": "بس لازم منفقدش الأمل",
+   "bytes": 35904
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "ko-b2-day13-s15",
+   "ko": "계획적으로 소비하는 습관이 필요합니다.",
+   "ar": "لازم عادة الصرف بتخطيط",
+   "bytes": 26304
+  }
+ ]
+}
