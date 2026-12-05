@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ko-b2-day22-s01",
+   "ko": "스포츠는 건강에 좋습니다.",
+   "ar": "الرياضة مفيدة للصحة",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ko-b2-day22-s02",
+   "ko": "팀 운동은 협력을 배우게 합니다.",
+   "ar": "رياضة الفريق بتعلمك التعاون",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ko-b2-day22-s03",
+   "ko": "혼자 하는 운동도 좋습니다.",
+   "ar": "الرياضة الفردية حلوة كمان",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ko-b2-day22-s04",
+   "ko": "저는 주말에 축구를 합니다.",
+   "ar": "أنا بلعب كورة في الويك إند",
+   "bytes": 26688
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ko-b2-day22-s05",
+   "ko": "규칙적인 운동이 중요합니다.",
+   "ar": "الانتظام في الرياضة مهم",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ko-b2-day22-s06",
+   "ko": "처음에는 힘들지만 익숙해집니다.",
+   "ar": "في الأول صعب بس بتتعود",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ko-b2-day22-s07",
+   "ko": "부상에 주의해야 합니다.",
+   "ar": "لازم ناخد بالنا من الإصابات",
+   "bytes": 19968
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ko-b2-day22-s08",
+   "ko": "준비 운동을 꼭 하세요.",
+   "ar": "اعمل تسخين أكيد",
+   "bytes": 26688
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ko-b2-day22-s09",
+   "ko": "팀에서는 소통이 중요합니다.",
+   "ar": "في الفريق التواصل مهم",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ko-b2-day22-s10",
+   "ko": "서로를 믿어야 합니다.",
+   "ar": "لازم تثقوا في بعض",
+   "bytes": 16704
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "ko-b2-day22-s11",
+   "ko": "실수한 동료를 격려하세요.",
+   "ar": "شجع الزميل اللي غلط",
+   "bytes": 21504
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "ko-b2-day22-s12",
+   "ko": "승패보다 과정이 중요합니다.",
+   "ar": "المهم الطريق مش الفوز بس",
+   "bytes": 22848
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "ko-b2-day22-s13",
+   "ko": "스포츠로 친구를 만들 수 있습니다.",
+   "ar": "الرياضة بتعمل صداقات",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "ko-b2-day22-s14",
+   "ko": "저는 운동 후에 기분이 좋아집니다.",
+   "ar": "بعد الرياضة بحس بإحساس حلو",
+   "bytes": 20544
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "ko-b2-day22-s15",
+   "ko": "모두 함께 즐기는 것이 목표입니다.",
+   "ar": "الهدف إننا نستمتع كلنا",
+   "bytes": 20544
+  }
+ ]
+}
