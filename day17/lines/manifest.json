@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ko-b2-day17-s01",
+   "ko": "정치에 관심이 있으십니까?",
+   "ar": "عندك اهتمام بالسياسة؟",
+   "bytes": 30528
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ko-b2-day17-s02",
+   "ko": "조금 있습니다.",
+   "ar": "شوية",
+   "bytes": 11904
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ko-b2-day17-s03",
+   "ko": "선거는 중요합니다.",
+   "ar": "الانتخابات مهمة",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ko-b2-day17-s04",
+   "ko": "투표는 시민의 권리입니다.",
+   "ar": "التصويت حق للمواطن",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ko-b2-day17-s05",
+   "ko": "정책을 꼼꼼히 살펴봐야 합니다.",
+   "ar": "لازم نراجع البرامج كويس",
+   "bytes": 27072
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ko-b2-day17-s06",
+   "ko": "공약을 지키는지 확인해야 합니다.",
+   "ar": "لازم نتأكد بينفذوا وعودهم",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ko-b2-day17-s07",
+   "ko": "비판과 감시가 필요합니다.",
+   "ar": "النقد والمراقبة ضروريين",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ko-b2-day17-s08",
+   "ko": "시민이 참여해야 사회가 변합니다.",
+   "ar": "لازم المواطنين يشاركوا عشان المجتمع يتغير",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ko-b2-day17-s09",
+   "ko": "지역 문제에도 관심을 가져야 합니다.",
+   "ar": "لازم نهتم بمشاكل المنطقة كمان",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ko-b2-day17-s10",
+   "ko": "작은 참여가 힘이 됩니다.",
+   "ar": "المشاركة الصغيرة بتبقى قوة",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "ko-b2-day17-s11",
+   "ko": "대화와 토론이 중요합니다.",
+   "ar": "الحوار والمناقشة مهمين",
+   "bytes": 19008
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "ko-b2-day17-s12",
+   "ko": "상대 의견을 존중해야 합니다.",
+   "ar": "لازم نحترم رأي التاني",
+   "bytes": 20544
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "ko-b2-day17-s13",
+   "ko": "극단적인 주장은 도움이 안 됩니다.",
+   "ar": "الكلام المتطرف مش بيساعد",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "ko-b2-day17-s14",
+   "ko": "저는 지역 봉사 활동에 참여합니다.",
+   "ar": "أنا بشارك في أنشطة تطوعية محلية",
+   "bytes": 49728
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "ko-b2-day17-s15",
+   "ko": "관심이 변화를 만듭니다.",
+   "ar": "الاهتمام بيعمل تغيير",
+   "bytes": 22272
+  }
+ ]
+}
