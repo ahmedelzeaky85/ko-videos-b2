@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ko-b2-day05-s01",
+   "ko": "요즘 스트레스가 많아 보입니다.",
+   "ar": "شكلك متضايق كتير اليومين دول",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ko-b2-day05-s02",
+   "ko": "업무량이 너무 많아졌습니다.",
+   "ar": "الشغل زاد جداً",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ko-b2-day05-s03",
+   "ko": "잠을 충분히 자지 못합니다.",
+   "ar": "مش بنام كفاية",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ko-b2-day05-s04",
+   "ko": "그러면 건강에 안 좋습니다.",
+   "ar": "ده مش كويس للصحة",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ko-b2-day05-s05",
+   "ko": "규칙적인 생활이 필요합니다.",
+   "ar": "لازم نظام حياة منتظم",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ko-b2-day05-s06",
+   "ko": "저녁에는 일을 하지 않으려고 합니다.",
+   "ar": "بحاول ماشتغلش بالليل",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ko-b2-day05-s07",
+   "ko": "가벼운 운동이 도움이 됩니다.",
+   "ar": "الرياضة الخفيفة بتساعد",
+   "bytes": 32832
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ko-b2-day05-s08",
+   "ko": "주말에는 완전히 쉬어야 합니다.",
+   "ar": "الويك إند لازم أرتاح خالص",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ko-b2-day05-s09",
+   "ko": "사람들과 이야기하는 것도 좋습니다.",
+   "ar": "الكلام مع الناس بيساعد كمان",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ko-b2-day05-s10",
+   "ko": "혼자 있는 시간도 필요합니다.",
+   "ar": "محتاج وقت لوحدي كمان",
+   "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "ko-b2-day05-s11",
+   "ko": "스트레스를 무시하면 안 됩니다.",
+   "ar": "مينفعش نتجاهل الضغط",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "ko-b2-day05-s12",
+   "ko": "증상이 계속되면 병원에 가세요.",
+   "ar": "لو الأعراض كملت روح للدكتور",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "ko-b2-day05-s13",
+   "ko": "건강이 가장 중요합니다.",
+   "ar": "الصحة أهم حاجة",
+   "bytes": 19008
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "ko-b2-day05-s14",
+   "ko": "일보다 건강을 먼저 생각하세요.",
+   "ar": "فكر في صحتك قبل الشغل",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "ko-b2-day05-s15",
+   "ko": "저도 생활 습관을 바꾸고 있습니다.",
+   "ar": "أنا كمان بغير عاداتي",
+   "bytes": 25344
+  }
+ ]
+}
