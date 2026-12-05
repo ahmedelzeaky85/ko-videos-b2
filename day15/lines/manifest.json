@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 15,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ko-b2-day15-s01",
+   "ko": "예술이 삶에 어떤 의미가 있습니까?",
+   "ar": "الفن معناه إيه في الحياة؟",
+   "bytes": 64704
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ko-b2-day15-s02",
+   "ko": "예술은 감정을 표현하는 방법입니다.",
+   "ar": "الفن طريقة للتعبير عن الإحساس",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ko-b2-day15-s03",
+   "ko": "좋은 작품은 생각하게 만듭니다.",
+   "ar": "العمل الحلو بيخليك تفكر",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ko-b2-day15-s04",
+   "ko": "저는 음악을 들으면 마음이 편해집니다.",
+   "ar": "لما بسمع مزيكا بحس براحة",
+   "bytes": 35328
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ko-b2-day15-s05",
+   "ko": "창의성은 훈련으로 키울 수 있습니다.",
+   "ar": "الإبداع ممكن يتطور بالتمرين",
+   "bytes": 24192
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ko-b2-day15-s06",
+   "ko": "새로운 경험을 많이 해야 합니다.",
+   "ar": "لازم تجرب حاجات جديدة كتير",
+   "bytes": 41088
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ko-b2-day15-s07",
+   "ko": "실패를 두려워하면 창의성이 줄어듭니다.",
+   "ar": "الخوف من الفشل بيقلل الإبداع",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ko-b2-day15-s08",
+   "ko": "다른 사람의 작품을 많이 보세요.",
+   "ar": "شوف أعمال ناس تانية كتير",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ko-b2-day15-s09",
+   "ko": "영감은 일상에서 옵니다.",
+   "ar": "الإلهام بييجي من الحياة اليومية",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ko-b2-day15-s10",
+   "ko": "기록하는 습관이 도움이 됩니다.",
+   "ar": "عادة التسجيل بتساعد",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day15-line011.mp3",
+   "sentence_id": "ko-b2-day15-s11",
+   "ko": "완벽하지 않아도 괜찮습니다.",
+   "ar": "مفيش مشكلة لو مش كامل",
+   "bytes": 17664
+  },
+  {
+   "line": 12,
+   "file": "day15-line012.mp3",
+   "sentence_id": "ko-b2-day15-s12",
+   "ko": "일단 시작하는 것이 중요합니다.",
+   "ar": "المهم تبدأ",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day15-line013.mp3",
+   "sentence_id": "ko-b2-day15-s13",
+   "ko": "저는 주말마다 그림을 그립니다.",
+   "ar": "أنا برسم كل ويك إند",
+   "bytes": 93312
+  },
+  {
+   "line": 14,
+   "file": "day15-line014.mp3",
+   "sentence_id": "ko-b2-day15-s14",
+   "ko": "그 시간이 저에게 힘이 됩니다.",
+   "ar": "الوقت ده بيديني قوة",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day15-line015.mp3",
+   "sentence_id": "ko-b2-day15-s15",
+   "ko": "창작은 용기가 필요합니다.",
+   "ar": "الإبداع محتاج شجاعة",
+   "bytes": 33792
+  }
+ ]
+}
