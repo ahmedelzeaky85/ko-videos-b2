@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-b2-day23-s01",
+   "ko": "건강한 식습관이 중요합니다.",
+   "ar": "عادات الأكل الصحية مهمة",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-b2-day23-s02",
+   "ko": "채소와 과일을 많이 먹으세요.",
+   "ar": "كل خضار وفاكهة كتير",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-b2-day23-s03",
+   "ko": "가공식품은 줄이는 것이 좋습니다.",
+   "ar": "الأحسن تقلل الأكل المصنع",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-b2-day23-s04",
+   "ko": "설탕을 너무 많이 먹지 마세요.",
+   "ar": "متاكلش سكر كتير",
+   "bytes": 30912
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-b2-day23-s05",
+   "ko": "물을 충분히 마셔야 합니다.",
+   "ar": "لازم تشرب ميه كفاية",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-b2-day23-s06",
+   "ko": "아침을 거르면 안 됩니다.",
+   "ar": "مينفعش تسيب الفطار",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-b2-day23-s07",
+   "ko": "천천히 먹는 습관을 들이세요.",
+   "ar": "اتعود تاكل بالراحة",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-b2-day23-s08",
+   "ko": "과식은 건강에 해롭습니다.",
+   "ar": "الأكل الزيادة مضر بالصحة",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-b2-day23-s09",
+   "ko": "저는 저녁을 가볍게 먹습니다.",
+   "ar": "أنا بتعشى خفيف",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-b2-day23-s10",
+   "ko": "요리해서 먹으면 더 건강합니다.",
+   "ar": "لو طبخت بنفسك يبقى أصح",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "ko-b2-day23-s11",
+   "ko": "나트륨을 줄여야 합니다.",
+   "ar": "لازم نقلل الملح",
+   "bytes": 15744
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "ko-b2-day23-s12",
+   "ko": "식사 시간을 규칙적으로 하세요.",
+   "ar": "خلي مواعيد الأكل منتظمة",
+   "bytes": 20544
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "ko-b2-day23-s13",
+   "ko": "간식도 신중하게 고르세요.",
+   "ar": "اختار السناك بحرص",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "ko-b2-day23-s14",
+   "ko": "건강 검진을 정기적으로 받으세요.",
+   "ar": "اعمل فحص دوري",
+   "bytes": 23808
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "ko-b2-day23-s15",
+   "ko": "좋은 습관은 오래 걸립니다.",
+   "ar": "العادة الحلوة محتاجة وقت",
+   "bytes": 19968
+  }
+ ]
+}
