@@ -1,0 +1,168 @@
+{
+ "level": "b2",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ko-b2-day06-s01",
+   "ko": "회의를 시작하겠습니다. 안건부터 보시죠.",
+   "ar": "هنبدأ الاجتماع. نشوف المواضيع",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ko-b2-day06-s02",
+   "ko": "네, 먼저 일정 문제부터 이야기하면 좋겠습니다.",
+   "ar": "أيوه، نبدأ بمشكلة الجدول الزمني",
+   "bytes": 33792
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ko-b2-day06-s03",
+   "ko": "이번 주 일정이 너무 빡빡합니다.",
+   "ar": "جدول الأسبوع ده مضغوط جداً",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ko-b2-day06-s04",
+   "ko": "저도 같은 생각입니다. 인력이 부족합니다.",
+   "ar": "أنا كمان شايف كده. في نقص في الفريق",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ko-b2-day06-s05",
+   "ko": "어떤 부분이 가장 급합니까?",
+   "ar": "أنهي جزء مستعجل أكتر؟",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ko-b2-day06-s06",
+   "ko": "고객 요청이 가장 급합니다.",
+   "ar": "طلبات العملاء هي المستعجلة",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ko-b2-day06-s07",
+   "ko": "그럼 우선순위를 다시 정합시다.",
+   "ar": "طيب نحدد الأولويات تاني",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ko-b2-day06-s08",
+   "ko": "좋습니다. 제가 목록을 정리하겠습니다.",
+   "ar": "حلو. أنا هرتب القائمة",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ko-b2-day06-s09",
+   "ko": "마감일은 언제로 하면 좋을까요?",
+   "ar": "نخلي الموعد النهائي إمتى؟",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ko-b2-day06-s10",
+   "ko": "다음 주 금요일이 현실적입니다.",
+   "ar": "الجمعة الجاي واقعي",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ko-b2-day06-s11",
+   "ko": "그 사이에 진행 상황을 공유해 주세요.",
+   "ar": "في الوقت ده شاركوا التقدم",
+   "bytes": 23232
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ko-b2-day06-s12",
+   "ko": "매일 아침 짧게 보고하겠습니다.",
+   "ar": "هبلغ كل صباح بشكل قصير",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ko-b2-day06-s13",
+   "ko": "추가 인력이 필요합니까?",
+   "ar": "محتاجين ناس زيادة؟",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ko-b2-day06-s14",
+   "ko": "한 명만 더 있으면 충분합니다.",
+   "ar": "شخص واحد زيادة يكفي",
+   "bytes": 20352
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ko-b2-day06-s15",
+   "ko": "제가 위에 요청하겠습니다.",
+   "ar": "أنا هطلب من الإدارة",
+   "bytes": 18624
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ko-b2-day06-s16",
+   "ko": "감사합니다. 그러면 일정이 맞을 겁니다.",
+   "ar": "شكراً. كده الجدول هيظبط",
+   "bytes": 26688
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ko-b2-day06-s17",
+   "ko": "다른 안건 있으십니까?",
+   "ar": "في مواضيع تانية؟",
+   "bytes": 16128
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ko-b2-day06-s18",
+   "ko": "없습니다. 오늘 논의로 충분합니다.",
+   "ar": "لأ. النقاش النهارده كفاية",
+   "bytes": 24192
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ko-b2-day06-s19",
+   "ko": "그럼 회의를 마치겠습니다. 수고하셨습니다.",
+   "ar": "طيب نقفل الاجتماع. شكراً ليكم",
+   "bytes": 28608
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ko-b2-day06-s20",
+   "ko": "수고하셨습니다. 정리해서 공유하겠습니다.",
+   "ar": "شكراً. هرتب وأشارك",
+   "bytes": 24384
+  }
+ ]
+}
