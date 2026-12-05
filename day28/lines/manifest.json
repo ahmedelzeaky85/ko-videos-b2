@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ko-b2-day28-s01",
+   "ko": "국제 관계는 복잡합니다.",
+   "ar": "العلاقات الدولية معقدة",
+   "bytes": 18624
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ko-b2-day28-s02",
+   "ko": "경제와 정치가 연결되어 있습니다.",
+   "ar": "الاقتصاد والسياسة مترابطين",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ko-b2-day28-s03",
+   "ko": "무역은 모든 나라에 중요합니다.",
+   "ar": "التجارة مهمة لكل بلد",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ko-b2-day28-s04",
+   "ko": "문화 교류도 활발합니다.",
+   "ar": "التبادل الثقافي نشط كمان",
+   "bytes": 42624
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ko-b2-day28-s05",
+   "ko": "언어를 배우면 이해가 깊어집니다.",
+   "ar": "لو اتعلمت اللغة الفهم بيتعمق",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ko-b2-day28-s06",
+   "ko": "분쟁은 대화로 해결해야 합니다.",
+   "ar": "الخلافات لازم تتحل بالحوار",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ko-b2-day28-s07",
+   "ko": "국제 기구의 역할이 있습니다.",
+   "ar": "في دور للمنظمات الدولية",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ko-b2-day28-s08",
+   "ko": "기후 변화는 공동의 문제입니다.",
+   "ar": "تغير المناخ مشكلة مشتركة",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ko-b2-day28-s09",
+   "ko": "한국과 이집트의 관계도 발전하고 있습니다.",
+   "ar": "علاقات كوريا ومصر بتتطور كمان",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ko-b2-day28-s10",
+   "ko": "관광과 투자가 늘었습니다.",
+   "ar": "السياحة والاستثمار زادوا",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "ko-b2-day28-s11",
+   "ko": "유학생 교류도 많습니다.",
+   "ar": "تبادل الطلبة كتير",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "ko-b2-day28-s12",
+   "ko": "서로의 문화를 존중해야 합니다.",
+   "ar": "لازم نحترم ثقافة بعض",
+   "bytes": 20544
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "ko-b2-day28-s13",
+   "ko": "편견을 줄이는 것이 중요합니다.",
+   "ar": "تقليل الأفكار المسبقة مهم",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "ko-b2-day28-s14",
+   "ko": "미디어의 역할도 큽니다.",
+   "ar": "دور الإعلام كبير كمان",
+   "bytes": 15744
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "ko-b2-day28-s15",
+   "ko": "저는 국제 협력이 필요하다고 봅니다.",
+   "ar": "أنا شايف إن التعاون الدولي ضروري",
+   "bytes": 30144
+  }
+ ]
+}
