@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-b2-day04-s01",
+   "ko": "어떤 경력을 쌓고 싶으세요?",
+   "ar": "عايز تبني مسار مهني إزاي؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-b2-day04-s02",
+   "ko": "저는 전문가가 되고 싶습니다.",
+   "ar": "عايز أبقى متخصص",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-b2-day04-s03",
+   "ko": "경력을 위해 이직을 고민하고 있습니다.",
+   "ar": "بفكر أغير شغل عشان مسيرتي",
+   "bytes": 23808
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-b2-day04-s04",
+   "ko": "지금 회사에서 배울 것이 많습니다.",
+   "ar": "في الشركة دي بتعلم حاجات كتير",
+   "bytes": 51264
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-b2-day04-s05",
+   "ko": "하지만 성장의 기회가 부족합니다.",
+   "ar": "بس فرص التطور قليلة",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-b2-day04-s06",
+   "ko": "상사와 상담해 보는 것이 좋겠습니다.",
+   "ar": "الأحسن تتكلم مع مديرك",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-b2-day04-s07",
+   "ko": "연봉도 중요한 요소입니다.",
+   "ar": "المرتب كمان عامل مهم",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-b2-day04-s08",
+   "ko": "하지만 일의 보람도 중요합니다.",
+   "ar": "بس الرضا في الشغل مهم كمان",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-b2-day04-s09",
+   "ko": "장기적인 계획을 세워야 합니다.",
+   "ar": "لازم نعمل خطة طويلة المدى",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-b2-day04-s10",
+   "ko": "매년 목표를 정하고 있습니다.",
+   "ar": "بحدد هدف كل سنة",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "ko-b2-day04-s11",
+   "ko": "새로운 기술을 배우면 도움이 됩니다.",
+   "ar": "تعلم مهارات جديدة بيساعد",
+   "bytes": 43584
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "ko-b2-day04-s12",
+   "ko": "인맥을 만드는 것도 중요합니다.",
+   "ar": "بناء العلاقات مهم كمان",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "ko-b2-day04-s13",
+   "ko": "실패를 두려워하지 마세요.",
+   "ar": "متخافش من الفشل",
+   "bytes": 59712
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "ko-b2-day04-s14",
+   "ko": "경험은 결국 자산이 됩니다.",
+   "ar": "الخبرة في الآخر بتبقى رأس مال",
+   "bytes": 30912
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "ko-b2-day04-s15",
+   "ko": "천천히 성장하면 됩니다.",
+   "ar": "اتطور بالراحة وخلاص",
+   "bytes": 21312
+  }
+ ]
+}
