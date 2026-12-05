@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ko-b2-day11-s01",
+   "ko": "관계에서 갈등은 자연스러운 것입니다.",
+   "ar": "الخلاف في العلاقات طبيعي",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ko-b2-day11-s02",
+   "ko": "중요한 것은 해결 방식입니다.",
+   "ar": "المهم طريقة الحل",
+   "bytes": 30528
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ko-b2-day11-s03",
+   "ko": "먼저 상대방 이야기를 들어야 합니다.",
+   "ar": "الأول لازم تسمع الطرف التاني",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ko-b2-day11-s04",
+   "ko": "감정적으로 말하면 악화됩니다.",
+   "ar": "لو اتكلمت بعصبية الموضوع يسوء",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ko-b2-day11-s05",
+   "ko": "차분하게 대화하는 것이 좋습니다.",
+   "ar": "الأحسن تتكلم بهدوء",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ko-b2-day11-s06",
+   "ko": "자신의 감정을 솔직하게 표현하세요.",
+   "ar": "عبّر عن إحساسك بصراحة",
+   "bytes": 35328
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ko-b2-day11-s07",
+   "ko": "비난보다는 부탁으로 말하세요.",
+   "ar": "اتكلم كطلب مش كلوم",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ko-b2-day11-s08",
+   "ko": "사과가 필요한 때도 있습니다.",
+   "ar": "في أوقات محتاجة اعتذار",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ko-b2-day11-s09",
+   "ko": "모든 갈등을 해결할 필요는 없습니다.",
+   "ar": "مش كل خلاف لازم يتحل",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ko-b2-day11-s10",
+   "ko": "때로는 거리를 두는 것이 낫습니다.",
+   "ar": "أحياناً الأفضل تبعد شوية",
+   "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "ko-b2-day11-s11",
+   "ko": "서로의 차이를 인정해야 합니다.",
+   "ar": "لازم تعترف بالاختلافات",
+   "bytes": 17472
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "ko-b2-day11-s12",
+   "ko": "신뢰는 시간이 걸립니다.",
+   "ar": "الثقة محتاجة وقت",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "ko-b2-day11-s13",
+   "ko": "한 번 깨진 신뢰는 회복이 어렵습니다.",
+   "ar": "الثقة لما تنكسر صعب ترجع",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "ko-b2-day11-s14",
+   "ko": "그래도 노력할 가치가 있습니다.",
+   "ar": "بس بيستاهل نحاول",
+   "bytes": 19968
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "ko-b2-day11-s15",
+   "ko": "좋은 관계는 삶의 힘이 됩니다.",
+   "ar": "العلاقات الحلوة بتدي قوة للحياة",
+   "bytes": 25344
+  }
+ ]
+}
