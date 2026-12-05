@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ko-b2-day09-s01",
+   "ko": "요즘 뉴스를 어떻게 접하세요?",
+   "ar": "بتتابع الأخبار إزاي اليومين دول؟",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ko-b2-day09-s02",
+   "ko": "주로 인터넷 기사를 읽습니다.",
+   "ar": "بقرا مقالات على النت أكتر",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ko-b2-day09-s03",
+   "ko": "가짜 뉴스가 문제입니다.",
+   "ar": "الأخبار الكدابة مشكلة",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ko-b2-day09-s04",
+   "ko": "사실 확인이 필수입니다.",
+   "ar": "التأكد من الحقيقة ضروري",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ko-b2-day09-s05",
+   "ko": "여론이 빠르게 형성됩니다.",
+   "ar": "الرأي العام بيتكون بسرعة",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ko-b2-day09-s06",
+   "ko": "한 번 퍼진 소문은 사라지지 않습니다.",
+   "ar": "الشائعة لما تنتشر مش بتختفي",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ko-b2-day09-s07",
+   "ko": "매체의 책임이 큽니다.",
+   "ar": "مسؤولية الوسائل كبيرة",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ko-b2-day09-s08",
+   "ko": "다양한 관점을 봐야 합니다.",
+   "ar": "لازم نشوف وجهات نظر مختلفة",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ko-b2-day09-s09",
+   "ko": "한쪽 의견만 믿으면 위험합니다.",
+   "ar": "خطر تصدق رأي واحد بس",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ko-b2-day09-s10",
+   "ko": "비판적으로 읽어야 합니다.",
+   "ar": "لازم تقرا بشكل نقدي",
+   "bytes": 30144
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "ko-b2-day09-s11",
+   "ko": "전문가의 의견도 참고합니다.",
+   "ar": "بستشير رأي المتخصصين كمان",
+   "bytes": 24192
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "ko-b2-day09-s12",
+   "ko": "댓글보다 기사 내용을 먼저 봐야 합니다.",
+   "ar": "الأحسن تقرا المقال قبل الكومنتات",
+   "bytes": 36672
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "ko-b2-day09-s13",
+   "ko": "미디어 리터러시 교육이 필요합니다.",
+   "ar": "محتاجين تعليم إعلامي",
+   "bytes": 21312
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "ko-b2-day09-s14",
+   "ko": "저는 여러 매체를 비교합니다.",
+   "ar": "أنا بقارن بين أكتر من وسيلة",
+   "bytes": 19392
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "ko-b2-day09-s15",
+   "ko": "스스로 판단하는 힘이 중요합니다.",
+   "ar": "قدرة الحكم بنفسك مهمة",
+   "bytes": 23808
+  }
+ ]
+}
