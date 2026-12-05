@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ko-b2-day27-s01",
+   "ko": "한국 사회는 빠르게 변하고 있습니다.",
+   "ar": "المجتمع الكوري بيتغير بسرعة",
+   "bytes": 26304
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ko-b2-day27-s02",
+   "ko": "가족 형태가 다양해졌습니다.",
+   "ar": "أشكال العيلة اتنوعت",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ko-b2-day27-s03",
+   "ko": "혼자 사는 사람이 늘었습니다.",
+   "ar": "اللي بيعيشوا لوحدهم زادوا",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ko-b2-day27-s04",
+   "ko": "결혼과 출산에 대한 생각이 달라졌습니다.",
+   "ar": "التفكير في الجواز والخلفة اتغير",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ko-b2-day27-s05",
+   "ko": "여성의 사회 진출이 늘었습니다.",
+   "ar": "مشاركة الستات في الشغل زادت",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ko-b2-day27-s06",
+   "ko": "일과 가정의 균형이 과제입니다.",
+   "ar": "التوازن بين الشغل والبيت تحدي",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ko-b2-day27-s07",
+   "ko": "고령화도 큰 문제입니다.",
+   "ar": "الشيخوخة مشكلة كبيرة كمان",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ko-b2-day27-s08",
+   "ko": "외국인 주민도 많아졌습니다.",
+   "ar": "المقيمين الأجانب زادوا",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ko-b2-day27-s09",
+   "ko": "다문화 사회로 가고 있습니다.",
+   "ar": "المجتمع بيتحول لمتعدد الثقافات",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ko-b2-day27-s10",
+   "ko": "세대 간 차이도 큽니다.",
+   "ar": "الفروق بين الأجيال كبيرة",
+   "bytes": 19008
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "ko-b2-day27-s11",
+   "ko": "전통과 변화가 공존합니다.",
+   "ar": "التقاليد والتغيير موجودين مع بعض",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "ko-b2-day27-s12",
+   "ko": "저는 이 변화를 긍정적으로 봅니다.",
+   "ar": "أنا شايف التغيير ده إيجابي",
+   "bytes": 25152
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "ko-b2-day27-s13",
+   "ko": "하지만 준비도 필요합니다.",
+   "ar": "بس لازم استعداد كمان",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "ko-b2-day27-s14",
+   "ko": "사회적 대화가 중요합니다.",
+   "ar": "الحوار الاجتماعي مهم",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "ko-b2-day27-s15",
+   "ko": "서로 이해하려는 노력이 필요합니다.",
+   "ar": "لازم نحاول نفهم بعض",
+   "bytes": 22848
+  }
+ ]
+}
