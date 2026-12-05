@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ko-b2-day08-s01",
+   "ko": "교육 제도에 대해 어떻게 생각하세요?",
+   "ar": "إيه رأيك في نظام التعليم؟",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ko-b2-day08-s02",
+   "ko": "시험이 너무 많다고 생각합니다.",
+   "ar": "أنا شايف إن الامتحانات كتير أوي",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ko-b2-day08-s03",
+   "ko": "학생들이 창의성을 잃고 있습니다.",
+   "ar": "الطلبة بيفقدوا الإبداع",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ko-b2-day08-s04",
+   "ko": "암기보다 이해가 중요합니다.",
+   "ar": "الفهم أهم من الحفظ",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ko-b2-day08-s05",
+   "ko": "토론 수업이 더 많아져야 합니다.",
+   "ar": "لازم حصص المناقشة تزيد",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ko-b2-day08-s06",
+   "ko": "선생님의 역할도 바뀌고 있습니다.",
+   "ar": "دور المدرس بيتغير كمان",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ko-b2-day08-s07",
+   "ko": "학생 개개인의 속도를 존중해야 합니다.",
+   "ar": "لازم نحترم سرعة كل طالب",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ko-b2-day08-s08",
+   "ko": "평가 방식도 다양해져야 합니다.",
+   "ar": "طرق التقييم لازم تتنوع",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ko-b2-day08-s09",
+   "ko": "진로 교육이 부족합니다.",
+   "ar": "في نقص في التوجيه المهني",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ko-b2-day08-s10",
+   "ko": "학생들이 스스로 선택해야 합니다.",
+   "ar": "الطلبة لازم يختاروا بنفسهم",
+   "bytes": 20928
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "ko-b2-day08-s11",
+   "ko": "부모의 역할도 중요합니다.",
+   "ar": "دور الأهل مهم كمان",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "ko-b2-day08-s12",
+   "ko": "경쟁보다 협력을 배워야 합니다.",
+   "ar": "لازم نتعلم التعاون أكتر من التنافس",
+   "bytes": 31104
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "ko-b2-day08-s13",
+   "ko": "좋은 교육은 미래를 바꿉니다.",
+   "ar": "التعليم الحلو بيغير المستقبل",
+   "bytes": 22848
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "ko-b2-day08-s14",
+   "ko": "저는 평생 교육이 필요하다고 봅니다.",
+   "ar": "أنا شايف إن التعليم لازم يستمر طول العمر",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "ko-b2-day08-s15",
+   "ko": "배우는 즐거움을 잃지 않아야 합니다.",
+   "ar": "لازم منفقدش متعة التعلم",
+   "bytes": 20544
+  }
+ ]
+}
