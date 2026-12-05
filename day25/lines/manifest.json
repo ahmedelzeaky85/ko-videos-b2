@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ko-b2-day25-s01",
+   "ko": "미래를 어떻게 예상하십니까?",
+   "ar": "بتتوقع المستقبل إزاي؟",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ko-b2-day25-s02",
+   "ko": "기술은 더 발전할 것입니다.",
+   "ar": "التقنية هتتطور أكتر",
+   "bytes": 21888
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ko-b2-day25-s03",
+   "ko": "일하는 방식도 바뀔 것입니다.",
+   "ar": "طريقة الشغل هتتغير كمان",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ko-b2-day25-s04",
+   "ko": "많은 직업이 사라질 수 있습니다.",
+   "ar": "وظايف كتير ممكن تختفي",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ko-b2-day25-s05",
+   "ko": "하지만 새로운 기회도 생깁니다.",
+   "ar": "بس فرص جديدة هتظهر",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ko-b2-day25-s06",
+   "ko": "교육이 더 중요해질 것입니다.",
+   "ar": "التعليم هيبقى أهم",
+   "bytes": 200832
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ko-b2-day25-s07",
+   "ko": "평생 배우는 시대가 될 것입니다.",
+   "ar": "هيبقى عصر التعلم المستمر",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ko-b2-day25-s08",
+   "ko": "환경 문제는 더 심각해질 수 있습니다.",
+   "ar": "مشاكل البيئة ممكن تسوء",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ko-b2-day25-s09",
+   "ko": "국제 협력이 필요합니다.",
+   "ar": "التعاون الدولي ضروري",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ko-b2-day25-s10",
+   "ko": "개인의 선택도 영향을 줍니다.",
+   "ar": "اختيارات الفرد بتأثر كمان",
+   "bytes": 22272
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "ko-b2-day25-s11",
+   "ko": "저는 긍정적으로 보고 있습니다.",
+   "ar": "أنا شايف الأمور إيجابي",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "ko-b2-day25-s12",
+   "ko": "불확실성은 항상 있습니다.",
+   "ar": "عدم اليقين دايماً موجود",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "ko-b2-day25-s13",
+   "ko": "유연하게 대응해야 합니다.",
+   "ar": "لازم نتعامل بمرونة",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "ko-b2-day25-s14",
+   "ko": "준비하는 사람이 기회를 잡습니다.",
+   "ar": "اللي بيستعد بيمسك الفرصة",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "ko-b2-day25-s15",
+   "ko": "저는 언어 공부를 계속할 계획입니다.",
+   "ar": "أنا ناوي أكمل دراسة اللغات",
+   "bytes": 28032
+  }
+ ]
+}
